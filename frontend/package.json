@@ -1,0 +1,32 @@
+{
+  "name": "offline-ledger-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离线记账本 - Umi 前端应用",
+  "scripts": {
+    "dev": "umi dev",
+    "build": "umi build",
+    "start": "npm run dev",
+    "preview": "umi preview"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "@ant-design/pro-components": "^2.6.43",
+    "@umijs/plugins": "^4.0.90",
+    "ahooks": "^3.7.10",
+    "antd": "^5.12.5",
+    "dayjs": "^1.11.10",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.10.3",
+    "umi": "^4.0.90"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
